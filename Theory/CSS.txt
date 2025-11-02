@@ -1,0 +1,113 @@
+1.What is CSS and why do we use it?
+CSS stands for Cascading Style Sheets. We use it to control the presentation and visual styling of HTML documents. 
+It allows developers to manage colors, fonts, layouts, and responsiveness separately from the page structure.
+
+
+2. What are the three ways to apply CSS to a webpage?
+The three primary methods are Inline Styles, where CSS is applied directly to an element using the style attribute. 
+Internal (Embedded) Styles, where CSS is placed within a <style> tag in the <head> of the HTML document.
+ And External Stylesheets, where a separate .css file is linked using the <link> tag.
+
+
+
+3. What is the difference between class selector and id selector?
+A Class selector (prefixed with a dot, .) is used to select multiple elements and can be reused throughout a page. 
+An ID selector (prefixed with a hash, #) 
+is used to select one unique element and should be used only once per document.
+
+
+4. What are CSS box model properties?
+The CSS Box Model treats every HTML element as a rectangular box. Its properties, 
+from the innermost layer to the outermost, are Content, Padding, Border, and Margin.
+
+
+5. Explain padding, margin, and border.
+Padding is the space inside the element, between the content and the border. 
+It takes on the background color of the element. The Border is the line that wraps around the padding and content. 
+Margin is the space outside the element, used to push other elements away.
+
+
+6. What is the difference between display: block, inline, and inline-block?
+A block element starts on a new line, takes the full available width, and respects width and height settings. 
+An inline element flows with text, only takes necessary width, and ignores width and height.
+ An inline-block element flows like inline but honors the defined width and height.
+
+
+7. What is position property in CSS? Explain its types.
+The position property defines how an element is positioned on the page. 
+Its types include static (the default flow), relative (offset from its normal position), 
+absolute (relative to the nearest positioned ancestor), fixed (relative to the viewport), 
+and sticky (toggles between relative and fixed).
+
+
+8. What is the difference between absolute and relative positioning?
+Relative positioning offsets the element from its original position but still reserves its original space in the document flow. 
+Absolute positioning removes the element from the normal document flow and positions it relative 
+to its nearest non-static parent element.
+
+9. What is z-index in CSS?
+z-index controls the stacking order of positioned elements along the Z-axis (depth). 
+An element with a higher z-index value will be displayed in front of elements with a lower value. 
+It only works on elements that have a non-static position value.
+
+10. What are pseudo-classes? Give examples.
+Pseudo-classes are keywords used to define a special state of an element. 
+They start with a single colon (:). Common examples include :hover (when the mouse is over an element) 
+and :active (when the element is being clicked).
+
+
+11. What are pseudo-elements? Give examples.
+Pseudo-elements are used to style a specific part of an element. 
+They are denoted by a double colon (::). Examples are ::before and ::after, which are used to insert generated content, 
+and ::first-line, which styles the first line of text.
+
+12. What is the use of flexbox in CSS?
+Flexbox (Flexible Box Layout) is a one-dimensional layout model. 
+Its main use is to easily align and distribute space among items in a container, 
+typically along a single row or a single column.
+
+13. What is CSS Grid?
+CSS Grid is a two-dimensional layout system. 
+It allows developers to divide a container into columns and rows, making it ideal for creating complex, 
+large-scale page layouts and structure.
+
+14. Explain media queries with example.
+Media queries are a core component of Responsive Web Design (RWD). 
+They apply CSS styles only when specific conditions are met, most commonly the device's screen size. 
+An example is @media (max-width: 768px) { ... } to apply styles only on smaller screens.
+
+15. What is the difference between visibility: hidden and display: none?
+visibility: hidden hides the element visually, 
+but the element still takes up its original space in the document layout. 
+display: none completely removes the element from the document flow, causing it to take up no space at all.
+
+
+16. What is overflow in CSS?
+The overflow property dictates what happens when the content of an element exceeds the dimensions of its container. 
+Common values are hidden (which clips the excess content), scroll (which always adds scrollbars), 
+and auto (which adds scrollbars only when needed).
+
+
+17. What are CSS units? Difference between px, em, rem, %?
+CSS units are used to specify the size and measurement of properties like font size or width.
+ px is an absolute unit. em is relative to the parent element's font size. rem is relative to the 
+ root (<html>) element's font size. % is a relative unit based on the size of the parent element.
+
+
+18. What is specificity in CSS?
+Specificity is the set of rules used by browsers to determine which CSS rule applies to an element when multiple
+ rules target it. It is calculated by weighting selectors: ID selectors are highest, followed by Class selectors, 
+ and then Element selectors.
+
+
+19. What is the difference between transition and animation?
+A Transition is a simple change between two defined states
+(e.g., from :hover to normal) and requires a trigger to start.
+ An Animation uses @keyframes to define a sequence of styles, can have multiple intermediate states,
+  and can run automatically or loop.
+
+
+20. What is !important in CSS? When should it be used?
+The !important keyword overrides all other declarations, including those with higher specificity. 
+It is generally discouraged as it breaks the natural flow of the cascade. It should only be used as a last resort,
+ such as for quick debugging or overriding styles in external libraries.

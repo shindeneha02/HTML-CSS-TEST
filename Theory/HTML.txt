@@ -1,0 +1,126 @@
+1. What is HTML and why is it used?
+
+ans=> HTML is Not a programming language , It is Hyper Text Markup language.
+    HTML is used to create webpages specially front end developer used to design the front look
+    of the website .
+    HTML contains structure for webpages in form of tags for example <p> tag, <head> tag, <title> tag,
+    <heading> tag, <img> tag etc.
+
+
+2. Explain the structure of an HTML document.
+
+ans=> structure of HTML 
+ 
+  <DOCTYPE html> ---> opening tag also called as root tag all elements of HTML comes under this tag.
+    <head> --->  this section contains meta data about the document.
+    <title>  </title> ----> it defines title of the document and it displayed on browser's window tab bar. 
+    </head>
+    <body>  </body> --->this is main section of HTML . all the content which are going to visible on webpage comes under this tag e.g. img,links,forms,videos,texts,headings etc.
+</html> --> closing tag after this tag no HTML elements tags
+
+
+
+3. What is the difference between <div> and <span>?
+
+ans=> <div> tag is block level element it takes full width. and used for content division
+<span> tag is an inline  element , only taking necessary width . span tag used for inline text grouping .
+
+
+4. What is the purpose of the <!DOCTYPE html> declaration?
+
+ans=> it tells the browser to expect HTML 5 document. and ensures the page renders in the proper, and modern standard .
+and this is mendatory instruction for browser.
+
+
+5. What are semantic HTML tags? Give examples.
+
+ans=> semantic tags clearly describe their contents and meaning to the browser.
+hey improve accessibility, SEO, and developer readability.
+ Examples are: <header>, <nav>, <main>, and <article>.
+
+
+
+6. Explain the difference between HTML tags and HTML attributes.
+
+Tags define the element itself (e.g., <p>).
+Attributes provide additional information or configuration.
+Attributes are placed inside the opening tag as name-value pairs (e.g., class="highlight").
+
+
+7. What is the purpose of the <head> tag?
+The <head> contains all non-visual metadata about the document.
+It holds the page's <title> and links to resources like CSS (<link>).
+It's not displayed on the page itself.
+
+8. What is the <meta> tag used for?
+The <meta> tag is used to provide general metadata for the document.
+It sets the character encoding (e.g., UTF-8) and the page description.
+It is vital for browser configuration and search engine indexing (SEO).
+
+9. What is the difference between <strong> and <b> tags?
+<strong> is a semantic element; it means the content has strong importance.
+<b> is a presentational element; it simply makes the text visually bold.
+Use <strong> when emphasizing meaning, as it aids screen readers.
+
+
+10. What is the difference between ordered and unordered lists?
+
+An Ordered List (<ol>) is for sequential items where the order is significant (numbered).
+An Unordered List (<ul>) is for bulleted items where the order is not important.
+Both use the <li> tag for the individual list items.
+
+11. What are block-level and inline elements?
+Block-level elements always start on a new line and occupy the entire available width.
+Inline elements only occupy the width required by their content and flow with the text.
+Block elements (like <div>) support setting width and height, while inline elements (like <span>) generally do not
+
+12. What is the use of the <form> tag? Mention commonly used form input types.
+
+ The <form> tag is a container for collecting user input.
+ It defines where and how the data should be submitted (using the action and method attributes).
+ Common input types include text, password, email, and submit.
+
+
+13. What are self-closing tags? Give examples.
+These are tags that do not require a separate closing tag because they do not wrap content.
+They are also called void elements.
+Examples are <img>, <br>, and <input>.
+
+14. What is the purpose of the alt attribute in an <img> tag?
+The alt attribute provides alternative text for the image.
+It is essential for accessibility, as screen readers use it to describe the image.
+The text is displayed if the image file fails to load.
+
+
+15. Explain the difference between <link> and <script>.
+
+The <link> tag is used in the head to link external CSS stylesheets.
+The <script> tag is used to embed or reference external JavaScript code.
+<link> deals with styling; <script> deals with behavior/interactivity.
+
+
+16. What is an iframe? How is it used?
+An <iframe> (inline frame) is used to embed another separate HTML document within the current page.
+It creates a separate browsing context.
+It's commonly used to embed content like YouTube videos or Google Maps.
+
+17. What is the difference between id and class attributes?
+The id attribute must be unique to a single element on the page.
+The class attribute can be applied to multiple elements.
+id is used for highly specific styling/JS; class is for reusable styling.
+
+18. What is the use of the <table> tag? Name the table-related tags.
+
+The <table> tag is used to display tabular data (organized in rows and columns).
+The primary related tags are: <tr> (table row), <th> (header cell), and <td> (data cell).
+It can also include <thead>, <tbody>, and <tfoot> for semantic grouping.
+
+19. What are HTML entities? Give examples.
+ HTML entities are codes used to display reserved characters in HTML that have a special meaning.
+They are also used for characters not easily available on a keyboard.
+Examples: &lt; (<), &gt;$ ($>$), and  ` (non-breaking space).
+
+20. What is localStorage and sessionStorage in HTML5?
+Both are Web Storage APIs for storing client-side data.
+localStorage data has no expiration and persists even after the browser is closed.
+sessionStorage data is cleared automatically when the browser tab or window is closed.
